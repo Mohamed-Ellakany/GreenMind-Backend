@@ -141,7 +141,7 @@ For local development, startup seeds an administrator account:
 - Email: `admin@local`
 - Password: `ChangeMe!P@ssw0rd`
 
-This development-only credential must be replaced before deployment.
+This development-only credential must be replaced before deployment .
 
 ## Test
 
